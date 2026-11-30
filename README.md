@@ -45,3 +45,4 @@ The dashboard provides an overview of revenue, order volume, product performance
 This project helped me improve my Excel skills, understand sales performance, work with interactive dashboards, and convert raw data into meaningful business insights.
 
 # Dashboard Preview
+https://github.com/Manoj20-hub/FNP-Sales-Analysis-Dashboard/blob/main/Dashboard.png.png
